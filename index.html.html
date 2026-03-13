@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Txai Suruí | Voz da Floresta</title>
+    <style>
+        :root {
+            --verde-profundo: #132a13;
+            --verde-medio: #31572c;
+            --terracota: #bc4749;
+            --palha: #f2e8cf;
+            --branco: #ffffff;
+            --texto: #2b2d42;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--palha);
+            color: var(--texto);
+            line-height: 1.8;
+        }
+
+        /* --- NAVEGAÇÃO --- */
+        nav {
+            background-color: var(--verde-profundo);
+            padding: 1rem;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav ul li { margin: 0 15px; }
+
+        nav ul li a {
+            color: var(--palha);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover { color: var(--terracota); }
+
+        /* --- HEADER --- */
+        header {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        header h1 { font-size: 3.5rem; margin-bottom: 10px; border-bottom: 4px solid var(--terracota); }
+
+        /* --- CONTEÚDO --- */
+        main { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+
+        section { 
+            background: var(--branco); 
+            padding: 40px; 
+            margin-bottom: 40px; 
+            border-radius: 15px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        h2 { color: var(--verde-medio); margin-bottom: 20px; font-size: 1.8rem; }
+
+        .biografia-box { display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; }
+        
+        .destaque {
+            background-color: #f1faee;
+            border-left: 5px solid var(--verde-medio);
+            padding: 20px;
+            font-style: italic;
+            margin: 20px 0;
+        }
+
+        /* --- GALERIA --- */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .galeria img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: 0.4s;
+            filter: grayscale(30%);
+        }
+
+        .galeria img:hover { transform: translateY(-5px); filter: grayscale(0); }
+
+        /* --- DESAFIOS --- */
+        .alerta { border: 1px solid #ffccd5; background-color: #fff0f3; padding: 20px; border-radius: 8px; }
+
+        footer {
+            background-color: var(--verde-profundo);
+            color: var(--palha);
+            text-align: center;
+            padding: 40px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            header h1 { font-size: 2.2rem; }
+            section { padding: 20px; }
+            nav ul li { margin: 5px 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#bio">Biografia</a></li>
+            <li><a href="#conquistas">Conquistas</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#desafios">Desafios</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio">
+        <h1>Txai Suruí</h1>
+        <p>Liderança Indígena • Ativista Climática • Povo Paiter Suruí</p>
+    </header>
+
+    <main>
+        <section id="bio">
+            <h2>Mini Biografia</h2>
+            <div class="biografia-box">
+                <p><strong>Walelasoetxeige Suruí</strong>, conhecida como Txai Suruí, nasceu em 1997 e pertence ao povo indígena Paiter Suruí, da Terra Indígena Sete de Setembro (Rondônia). Filha de Almir e Neidinha Suruí, cresceu em um ambiente de luta pela preservação da Amazônia.</p>
+                <p>Estudou Direito na Universidade Federal de Rondônia (UNIR), utilizando o conhecimento jurídico para a defesa dos territórios originários e participando ativamente de organizações ambientais.</p>
+            </div>
+        </section>
+
+        <section id="conquistas">
+            <h2>Conquistas</h2>
+            <p>Em 2021, Txai ganhou reconhecimento internacional ao discursar na abertura da <strong>COP26</strong> em Glasgow. Ela chamou a atenção do mundo para os impactos da crise climática na Amazônia e o papel dos povos indígenas como guardiões da floresta.</p>
+            <div class="destaque">
+                "Outra conquista importante foi a criação do Movimento da Juventude Indígena de Rondônia, incentivando jovens na luta por direitos e preservação ambiental."
+            </div>
+        </section>
+
+        <section id="galeria">
+            <h2>Galeria</h2>
+            <div class="galeria">
+                <img src="https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/11/image770x420cropped.jpg?w=770" alt="Txai na COP26">
+                <img src="https://criancaenatureza.org.br/wp-content/uploads/2021/11/Painel4_Txai_Surui.jpeg" alt="Txai em Rondônia">
+                <img src="https://i0.wp.com/apublica.org/wp-content/uploads/2022/04/Txai-Surui.jpg?fit=1000%2C1000&ssl=1" alt="Amazônia Preservada">
+            </div>
+        </section>
+
+        <section id="realidades">
+            <h2>Múltiplas Realidades</h2>
+            <p>Txai destaca o contraste entre o desenvolvimento tecnológico urbano e as áreas da Amazônia que sofrem com desmatamento e invasões. Enquanto líderes mundiais discutem metas futuras, os povos indígenas já enfrentam os impactos climáticos no presente.</p>
+            <p>Ela reforça que o <strong>conhecimento tradicional indígena</strong> é a chave para encontrar soluções reais contra a crise climática mundial.</p>
+        </section>
+
+        <section id="desafios" class="alerta">
+            <h2>Desafios</h2>
+            <p>A luta não é fácil. Txai enfrenta a invasão de terras por garimpeiros e madeireiros ilegais, além da poluição por mercúrio nos rios, que adoece as comunidades. Existem também pressões políticas e ameaças constantes àqueles que defendem a floresta em pé.</p>
+        </section>
+
+        <section id="conclusao">
+            <h2>Conclusão</h2>
+            <p>A trajetória de Txai Suruí reforça a necessidade de proteger a floresta e ouvir os povos originários. Ela representa uma nova geração que une ativismo social e presença internacional para construir um futuro mais justo e respeitoso com a natureza.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Projeto Informativo - Txai Suruí</strong></p>
+        <p>Desenvolvido para conscientização ambiental e direitos indígenas.</p>
+        <p style="margin-top: 15px; font-size: 0.8rem; opacity: 0.7;">&copy; 2026</p>
+    </footer>
+
+</body>
+</html>
+      
+        
